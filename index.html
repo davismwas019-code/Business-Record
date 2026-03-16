@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Record System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Business Record System</h1>
+    
+    <div class="input-section">
+      <input type="text" id="description" placeholder="Description (Fuel, Car Service, etc)">
+      <input type="number" id="saleAmount" placeholder="Sale Amount (KES)">
+      <input type="number" id="expenseAmount" placeholder="Expense Amount (KES)">
+      <button id="addRecord">Add Record</button>
+    </div>
+
+    <div class="dashboard">
+      <h2>Business Dashboard</h2>
+      <div class="summary">
+        <div class="box green">
+          <h3>Total Sales</h3>
+          <p id="totalSales">KES 0</p>
+        </div>
+        <div class="box red">
+          <h3>Total Expenses</h3>
+          <p id="totalExpenses">KES 0</p>
+        </div>
+        <div class="box blue">
+          <h3>Net Profit</h3>
+          <p id="netProfit">KES 0</p>
+        </div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Description</th>
+          <th>Sale Amount (KES)</th>
+          <th>Expense Amount (KES)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="recordTable">
+        <!-- Records will be inserted here -->
+      </tbody>
+    </table>
+
+    <div class="actions">
+      <button id="exportCSV">Export to CSV</button>
+      <button id="clearRecords">Clear All Records</button>
+    </div>
+
+    <footer>
+      Business Record System &copy; 2026
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
